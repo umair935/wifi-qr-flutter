@@ -15,10 +15,6 @@ A Flutter app for sharing Wi-Fi without spelling out the password. Create a QR c
 - Everything stays on the phone; nothing is uploaded
 - Light and dark theme
 
-## Screenshots
-
-Screenshots will be added from a device build.
-
 ## The QR format
 
 Phones understand codes of the form
