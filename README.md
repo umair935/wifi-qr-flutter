@@ -2,6 +2,8 @@
 
 A Flutter app for sharing Wi-Fi without spelling out the password. Create a QR code for your network and guests join by pointing their phone camera at it, or scan someone else's code to save the network.
 
+**Live demo:** [umair935.github.io/wifi-qr-flutter/](https://umair935.github.io/wifi-qr-flutter/)
+
 [![Flutter CI](https://github.com/umair935/wifi-qr-flutter/actions/workflows/flutter.yml/badge.svg)](https://github.com/umair935/wifi-qr-flutter/actions/workflows/flutter.yml)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-3-0175C2?style=flat&logo=dart&logoColor=white)
