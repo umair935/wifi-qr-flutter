@@ -8,6 +8,18 @@ A Flutter app for sharing Wi-Fi without spelling out the password. Create a QR c
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-3-0175C2?style=flat&logo=dart&logoColor=white)
 
+<p align="center"><img src="docs/images/poster.jpg" alt="Wi-Fi QR overview" width="460"></p>
+
+## Screenshots
+
+<p>
+  <img src="docs/images/01-every-saved-network-in-one-list.jpg" alt="Every saved network in one list" width="49%">
+  <img src="docs/images/02-the-code-updates-as-you-type.jpg" alt="The code updates as you type" width="49%">
+  <img src="docs/images/03-checks-before-a-bad-code-is-made.jpg" alt="Checks before a bad code is made" width="49%">
+  <img src="docs/images/04-show-the-code-to-a-guest.jpg" alt="Show the code to a guest" width="49%">
+  <img src="docs/images/05-special-characters-handled.jpg" alt="Special characters handled" width="49%">
+</p>
+
 ## Features
 
 - Generate a Wi-Fi QR code for WPA/WPA2/WPA3, WEP or open networks, including hidden networks
